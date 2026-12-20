@@ -1,4 +1,4 @@
-namespace core;
+namespace collab_invitation_core;
 
 import std;
 

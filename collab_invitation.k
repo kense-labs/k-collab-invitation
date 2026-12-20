@@ -1,7 +1,7 @@
 namespace collab_invitation;
 
 import std;
-import .internal.core;
+import .internal.collab_invitation_core;
 
 struct Invite {
     status:     i64 = 0, // 0=PENDING, 1=ACCEPTED, 2=REVOKED
@@ -21,7 +21,7 @@ fn invitation_diagnostic(rc: i64) -> const u8[:] {
 }
 
 fn accept_invite(inv: Invite&, now_ts: i64) -> InviteOutcome {
-    if !core::is_pending(inv.status) {
+    if !collab_invitation_core::is_pending(inv.status) {
         return InviteOutcome { ok: false, rc: 1, status: inv.status };
     }
     if now_ts > inv.expires_at {
