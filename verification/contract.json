@@ -1,0 +1,8 @@
+{
+  "scope": "团队邀请生命周期状态机 (PENDING/ACCEPTED/REVOKED)，校验过期时间与单次消费语义，禁止重复接受或接收已撤回邀请。",
+  "domain": "邀请状态与当前时间跨越有效期共 16 组邀请接受验证。",
+  "mutant": [
+    "    if now_ts > inv.expires_at {",
+    "    if now_ts >= inv.expires_at {"
+  ]
+}
