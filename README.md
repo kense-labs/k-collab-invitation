@@ -1,6 +1,6 @@
 # k-collab-invitation
 
-K1904 · 邀请生命周期 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K1904 · 邀请生命周期 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 团队邀请生命周期状态机 (PENDING/ACCEPTED/REVOKED)，校验过期时间与单次消费语义，禁止重复接受或接收已撤回邀请。
 
@@ -11,7 +11,7 @@ K1904 · 邀请生命周期 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [�
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import collab_invitation;`：
 
 ```sh
-k add kense-labs/k-collab-invitation --version "^0.1.0"
+k add kense-labs/k-collab-invitation --version "^0.1.1"
 k lock
 k audit
 ```
