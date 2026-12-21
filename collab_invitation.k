@@ -14,13 +14,13 @@ struct InviteOutcome {
     status: i64  = 0,
 }
 
-fn invitation_diagnostic(rc: i64) -> const u8[:] {
+inline fn invitation_diagnostic(rc: i64) -> const u8[:] {
     if rc == 0 { return "ok"; }
     if rc == 1 { return "invite_not_pending"; }
     return "invite_expired";
 }
 
-fn accept_invite(inv: Invite&, now_ts: i64) -> InviteOutcome {
+inline fn accept_invite(inv: Invite&, now_ts: i64) -> InviteOutcome {
     if !collab_invitation_core::is_pending(inv.status) {
         return InviteOutcome { ok: false, rc: 1, status: inv.status };
     }
